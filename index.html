@@ -17,7 +17,7 @@
             </div>
             <ul>
                 <li><a href="">HOME</a></li>
-                <li><a href="">ABOUT</a></li>
+                <li><a href="Proj about.html">ABOUT</a></li>
                 <li><a href="">CLASSES</a></li>
                 <li><a href="">TRAINERS</a></li>
             </ul>
@@ -26,20 +26,20 @@
         <img src="picture.png" alt="">
         <div class="hero-text">
             <h1>TRANSFORM <span>YOUR BODY</span></h1>
-            <button>Get Started</button>
+            <button id="joinBtn">Get Started</button>
         </div>
     </div>
 <div class="section-title">
     <span>WHY CHOOSE PULSE ARENA?</span>
 </div>
-<div class="why-container">
+<div class="why-container">                                                                 
     <div class="feature">
         <i class="fa-solid fa-dumbbell"></i>
         <h3>STATE-OF-THE-ART EQUIPMENT</h3>
         <h5>Train with premium machines and modern facilities.</h5>
     </div>
     <div class="feature">
-        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-medal"></i>
         <h3>EXPERT TRAINER</h3>
         <h5>Certified professionals to guide your fitness journey.</h5>
     </div>
@@ -51,8 +51,71 @@
     <div class="feature">
         <i class="fa-solid fa-trophy"></i>
         <h3>ACHIEVE YOUR GOALS</h3>
-        <h5>Whether you're beginner or athlete, help you win.</h5>
+        <h5>Whether you're beginner or athlete, we help you win.</h5>
     </div>
 </div>
+<div class="classes-header">
+    <p>OUR <span>CLASSES</span></p>
+    <h5>FIND THE <span>PERFECT</span>WORKOUT FOR YOUR <span>GOALS</span></h5>
+</div>
+<div class="classes">
+    <div class="class-card">
+        <img src="Body Building.png" alt="Body Building">
+        <h3>Body Building</h3>
+        <h5>Build muscle. Get stronger.</h5>
+    </div>
+    <div class="class-card">
+        <img src="Cardio.png" alt="Cardio">
+        <h3>Cardio</h3>
+        <h5>Improve your heart health, one workout at a time</h5>
+    </div>
+    <div class="class-card">
+        <img src="Strength.png" alt="Strength">
+        <h3>Strength Training</h3>
+        <h5>High intensity, Maximum resultss</h5>
+    </div>
+    <div class="class-card">
+        <img src="Boxing.jpg" alt="Boxing">
+        <h3>Boxing Exercises</h3>
+        <h5>Punch, Sweat and Relieve stress</h5>
+    </div>
+</div>
+</div>
+
+<!-- Overlay -->
+ <div class="overlay" id="overlay">
+    <div class="signup-popup">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <h1>Register Now!</h1>
+        <p>Join now and start your fitness journey today</p>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="text" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <div class="password-box">
+                <input type="password" id="password" placeholder="Create a password" required>
+            </div>
+
+            <button type="submit" class="create-btn">Create Account</button>
+        </form>
+
+        <div class="divider">
+            <span>or</span>
+        </div>
+        <button class="google-btn">
+            <i class="fa-brands fa-google"></i>Sign up with Google
+        </button>
+
+        <p class="login">Already have an account?
+            <a href="#">Log In</a>
+        </p>
+    </div>
+ </div>
 </body>
 </html>
+<script src="Project.js"></script>

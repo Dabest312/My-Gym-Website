@@ -1,3 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+body {
+    overflow-x: hidden;
+}
 body{
     margin: 0;
     background-color: black;
@@ -30,6 +42,10 @@ li a {
 li a:hover::after {
     width: 100%;
 }
+/* Active */
+li a.active::after{
+    width: 100%;
+}
 .logo{
     display: flex;
     align-items: center;
@@ -60,6 +76,7 @@ h2{
     text-shadow: 0 0 12px #a855f7;
     font-size: 32px;
 }
+
 .container{
     /* max-width: 900px; */
     margin: 0 auto;
@@ -67,7 +84,7 @@ h2{
     width: 100vw;
 }
 img{
-    width: 100vw;
+    width: 100%;
     height: 500px;
     object-fit: cover;
     display: block;
@@ -131,7 +148,7 @@ button:active{
     justify-content: center;
     gap: 60px;
     margin-top: 50px;
-    flex-wrap: wrap;
+    flex-wrap: wrap;    
 }
 .feature {
     width: 250px;
@@ -154,4 +171,268 @@ button:active{
 }
 .feature:last-child {
     border-right: none;
+}
+ .classes-header {
+    text-align: center;
+    margin-top: 70px;
+ }
+ .classes-header p {
+    font-family: 'Oswald', sans-serif;
+    font-weight: bold;
+    font-size: 35px;
+ }
+ .classes-header p span {
+    color: #a855f7;
+    text-shadow: 0 0 12px #a855f7;
+ }
+ .classes-header h5 span {
+    color: #a855f7;
+    text-shadow: 0 0 12px #a855f7;
+ }
+.classes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.class-card {
+    background: #111;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.class-card:hover {
+    transform: translateY(-10px);
+}
+.class-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+.class-card h3 {
+    color: white;
+    padding: 15px 20px 10px;
+    font-size: 1.2rem;
+}
+.class-card p {
+    color: #bdbdbd;
+    padding: 0 20px 20px;
+    line-height: 1.6;
+}
+.class-card h5 {
+    padding: 20px;
+}
+/* Tablets */
+@media (max-width: 768px) {
+    .classes {
+        gap: 20px;
+    }
+    .class-card img {
+        height: 200px;
+    }
+}
+/* Phones */
+@media (max-width: 480px) {
+    .classes {
+        width: 95%;
+        gap: 15px;
+    }
+
+    .class-card img {
+        height: 180px;
+    }
+    .class-card h3 {
+        font-size: 1rem;
+    }
+    .class-card p {
+        font-size: 0.9rem;
+    }
+}
+/* Overlay */
+.overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 999;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+}
+/* Popup */
+.signup-popup{
+    width: 100%;
+    max-width: 500px;
+    background: #16171d;
+    border-radius: 18px;
+    padding: 35px;
+    color: white;
+    position: relative;
+    box-shadow: 0 0 40px rgba(0,0,0,.5);
+
+    transform: translateY(80px);
+    transition: .4s ease;
+}
+.overlay.show{
+    opacity: 1;
+    visibility: visible;
+}
+.overlay.show .signup-popup{
+    transform: translateY(0);
+}
+/* Close Button */
+.close-btn{
+    position: absolute;
+    left: 410px;
+    top: 10px;
+    background: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+
+}
+/* Headings */
+.signup-popup h1{
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 38px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #a855f7;
+    text-shadow: 0 0 12px #a855f7;
+}
+.signup-popup p{
+    text-align: center;
+    margin-bottom: 25px;
+}
+/* Label */
+form label{
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: 600;
+}
+/* Inputs */
+form input{
+    width: 100%;
+    padding: 15px;
+    background: #1d1e25;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    font-size: 16px;
+}
+form input:focus{
+    border-color: purple;
+}
+/* Create Button */
+.create-btn{
+    width: 100%;
+    margin-top: 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.create-btn:hover{
+    background: #9333ea;
+}
+/* Divider */
+.divider{
+    display: flex;
+    align-items: center;
+    margin: 25px 0;
+}
+.divider::before, .divider::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #444;
+}
+.divider span{
+    padding: 0 12px;
+    color: #aaa;
+}
+/* Google Button */
+.google-btn{
+    width: 100%;
+    padding: 14px;
+    background: transparent;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* Login */
+.login{
+    margin-top: 20px;
+}
+.login a{
+    color: #7a2cff;
+    text-decoration: none;
+}
+/* RESPONSIVE */
+@media(max-width:768px){
+    .signup-popup{
+        max-width: 95%;
+        padding: 25px;
+    }
+    .signup-popup h1{
+        font-size: 30px;
+    }
+}
+@media(max-width:480px){
+    .signup-popup{
+        padding: 20px;
+    }
+    .signup-popup h1{
+        font-size: 25px;
+    }
+    form input{
+        padding: 13px;
+        font-size: 15px;
+    }
+    .create-btn{
+        padding: 13px;
+    }
+}
+.google-btn i{
+    margin-right: 10px;
+    color: #a855f7;
+    text-shadow: 0 0 12px #a855f7;
+}
+
+/* ABOUT PAGE */
+.about-title{
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Orbitron', sans-serif;
+}
+.about-title span{
+    color: #a855f7;
+    text-shadow: 0 0 12px #a855f7;
+}
+.about-line{
+    width: 180px;
+    height: 3px;
+    background: #a855f7;
+    border: none;
+    margin: 20px auto 40px;
+}
+.about-text{
+    text-align: center;
+    font-family: 'Poppins', Georgia, 'Times New Roman', Times, serif;
+}
+.about-text span{
+    color: #a855f7;
+    text-shadow: 0 0 12px #a855f7;
 }
